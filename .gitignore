@@ -1,0 +1,63 @@
+# ==============================
+# Rust
+# ==============================
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# Keep Cargo.lock only for binaries
+# Uncomment below if this is a library
+#!Cargo.lock
+
+# ==============================
+# Environment variables
+# ==============================
+.env
+.env.*
+*.env
+
+# ==============================
+# Database files
+# ==============================
+*.db
+*.sqlite
+*.sqlite3
+
+# Migrations temporary files
+migrations/.DS_Store
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+*.out
+
+# ==============================
+# OS files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Editor / IDE
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# Temporary files
+# ==============================
+tmp/
+temp/
+*.tmp
+
+# ==============================
+# Node (if dashboard added later)
+# ==============================
+node_modules/
+dist/
+build/
