@@ -1,63 +1,30 @@
-# ==============================
 # Rust
-# ==============================
 /target/
 **/*.rs.bk
-Cargo.lock
 
-# Keep Cargo.lock only for binaries
-# Uncomment below if this is a library
-#!Cargo.lock
-
-# ==============================
-# Environment variables
-# ==============================
+# Environment
 .env
 .env.*
 *.env
 
-# ==============================
-# Database files
-# ==============================
+# Databases
 *.db
 *.sqlite
 *.sqlite3
 
-# Migrations temporary files
-migrations/.DS_Store
-
-# ==============================
 # Logs
-# ==============================
 *.log
 logs/
-*.out
 
-# ==============================
-# OS files
-# ==============================
+# AI models (optional: keep if private)
+models/*.pkl
+models/*.pt
+models/*.onnx
+
+# OS
 .DS_Store
 Thumbs.db
-desktop.ini
 
-# ==============================
-# Editor / IDE
-# ==============================
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# ==============================
-# Temporary files
-# ==============================
-tmp/
-temp/
-*.tmp
-
-# ==============================
-# Node (if dashboard added later)
-# ==============================
-node_modules/
-dist/
-build/
